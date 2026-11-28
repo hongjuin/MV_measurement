@@ -1,10 +1,10 @@
 # MV_measurement
 A. Physical Setup 
-● Camera Setup: Mount a standard webcam in a fixed top-down (perpendicular/orthogonal) position pointing directly at the measurement plane to 
+ 1. Camera Setup: Mount a standard webcam in a fixed top-down (perpendicular/orthogonal) position pointing directly at the measurement plane to 
 eliminate perspective distortion.
-● Background / Reference Plane: Place objects on a clean, solid background (e.g., 
+ 2. Background / Reference Plane: Place objects on a clean, solid background (e.g., 
 standard white paper). 
-● Reference Object / Marker: Include a reference object of known dimensions (e.g., the known width/height, such as handphone, or a standard calibration square) to derive the scale factor.
+ 3. Reference Object / Marker: Include a reference object of known dimensions (e.g., the known width/height, such as handphone, or a standard calibration square) to derive the scale factor.
 
 B. Image Processing Pipeline 
 Your algorithm should follow a modular pipeline. The following shows the suggested pipeline of 
