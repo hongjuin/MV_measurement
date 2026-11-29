@@ -6,9 +6,7 @@ eliminate perspective distortion.
 standard white paper). 
  3. Reference Object / Marker: Include a reference object of known dimensions (e.g., the known width/height, such as handphone, or a standard calibration square) to derive the scale factor.
 
-B. Image Processing Pipeline 
-Your algorithm should follow a modular pipeline. The following shows the suggested pipeline of 
-the steps involved as discussed in the class tutorials 
+B. Image Processing Pipeline: 
 1. Input Handling & Resizing: Capture live stream frames or load captured high-resolution 
 images. 
 2. Preprocessing: Convert image to grayscale, apply Gaussian blur smoothing to suppress 
